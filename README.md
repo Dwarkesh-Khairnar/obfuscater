@@ -12,3 +12,4 @@
     node index.js File-to-convert.html --mode base64 --out obfuscated.html
 
 - sometime it's not work (Overlap codes)
+- code if create one time then you modify and try so its cant affect on output
